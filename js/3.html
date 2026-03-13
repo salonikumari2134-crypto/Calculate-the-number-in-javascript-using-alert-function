@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculate Number Using Operators</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            text-align: center;
+        }
+
+        header {
+            background-color: blue;
+            color: white;
+            font-size: 30px;
+            font-weight: bold;
+            padding: 20px;
+            width: 100%;
+        }
+
+        .box {
+            width: 320px;
+            margin: 50px auto;
+            padding: 20px;
+            border: 2px solid black;
+            background-color: pink;   /* Pink Form Background */
+        }
+
+        button {
+            padding: 8px 15px;
+            margin-top: 10px;
+            background-color: yellow;
+            font-weight: bold;
+            border: 1px solid black;
+            cursor: pointer;
+        }
+
+        #resultBox {
+            margin-top: 15px;
+            font-size: 18px;
+            font-weight: bold;
+            color: green;
+        }
+
+        footer {
+            background-color: black;
+            color: white;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>CALCULATE NUMBER USING OPERATORS</header>
+
+<div class="box">
+
+    <label>Number 1:</label><br>
+    <input type="number" id="num1"><br><br>
+
+    <label>Number 2:</label><br>
+    <input type="number" id="num2"><br><br>
+
+    <label>Operator:</label><br>
+    <select id="operator">
+        <option value="+">Addition (+)</option>
+        <option value="-">Subtraction (-)</option>
+        <option value="*">Multiplication (*)</option>
+        <option value="/">Division (/)</option>
+    </select><br><br>
+
+    <button onclick="calculate()">Result</button>
+
+    <div id="resultBox"></div>
+
+</div>
+
+<footer>BCA Project</footer>
+
+<script>
+function calculate() {
+    var num1 = parseFloat(document.getElementById("num1").value);
+    var num2 = parseFloat(document.getElementById("num2").value);
+    var operator = document.getElementById("operator").value;
+    var result;
+
+    if (operator == "+") {
+        result = num1 + num2;
+    } 
+    else if (operator == "-") {
+        result = num1 - num2;
+    } 
+    else if (operator == "*") {
+        result = num1 * num2;
+    } 
+    else if (operator == "/") {
+        result = num1 / num2;
+    }
+
+    alert("Result = " + result);
+    document.getElementById("resultBox").innerHTML = "Result = " + result;
+}
+</script>
+
+</body>
+</html>

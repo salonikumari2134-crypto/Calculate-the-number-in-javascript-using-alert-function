@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sum Calculator</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f5f5f5;
+            text-align: center;
+        }
+
+        /* Header */
+        .header {
+            background-color: yellow;
+            padding: 15px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        /* Box */
+        .form-box {
+            margin-top: 40px;
+            background: white;
+            padding:30px ;
+            border-radius: 10px;
+            box-shadow: 0 0 10px;
+        }
+
+        input {
+            padding: 8px;
+            width: 180px;
+            margin: 5px;
+        }
+            footer {
+      background: #333;
+      color: white;
+      padding: 10px;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+    main {
+      margin: 40px;
+    }
+    input {
+        width:200px ;
+      padding: 10px;
+      margin: 10px;
+      font-size: 16px;
+    }
+
+        /* Button */
+        button {
+            background-color: pink;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        /* Result */
+        #result {
+            margin-top: 15px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        ADD TWO NUMBERS
+    </div>
+
+    <div class="form-box">
+        <h3>Enter Two Numbers</h3>
+
+        <input type="number" id="n1" placeholder="First number">
+        <br>
+        <input type="number" id="n2" placeholder="Second number">
+        <br>
+
+        <button onclick="sum()">Calculate Sum</button>
+
+        <div id="result"></div>
+    </div>
+      <footer>
+      BCA Assignment 1(2026)
+  </footer>
+
+    <script>
+        function sum() {
+            var a = Number(document.getElementById("n1").value);
+            var b = Number(document.getElementById("n2").value);
+            document.getElementById("result").innerHTML = "Sum = " + (a + b);
+        }
+    </script>
+
+</body>
+</html>
+
+
+
+
+
+
